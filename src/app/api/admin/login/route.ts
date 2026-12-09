@@ -77,7 +77,7 @@ export async function POST(req: NextRequest) {
     attempts.delete(ip);
 
     const token = createSessionToken(id.trim());
-    cookies().set(SESSION_COOKIE, token, sessionCookieOptions(SESSION_MAX_AGE));
+    (await cookies()).set(SESSION_COOKIE, token, sessionCookieOptions(SESSION_MAX_AGE));
 
     return NextResponse.json({ success: true, adminId: id.trim() });
   } catch (error: any) {

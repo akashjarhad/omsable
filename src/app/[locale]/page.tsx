@@ -11,13 +11,19 @@ import { ContactPreview } from '@/components/home/ContactPreview';
 
 export const dynamic = 'force-dynamic';
 
-export default function HomePage({
-  params: { locale },
-}: {
-  params: { locale: 'mr' | 'en' };
-}) {
+export default async function HomePage(
+  props: {
+    params: Promise<{ locale: 'mr' | 'en' }>;
+  }
+) {
+  const params = await props.params;
+
+  const {
+    locale
+  } = params;
+
   setRequestLocale(locale);
-  const products = getAllProducts();
+  const products = await getAllProducts();
 
   return (
     <div className="space-y-0">

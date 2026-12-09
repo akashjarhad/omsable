@@ -24,9 +24,19 @@ function getAdminPassword(): string {
 }
 
 function getSessionSecret(): string {
-  // A stable fallback keeps dev sessions valid across reloads. In production,
-  // always set ADMIN_SESSION_SECRET to a long random string.
-  return process.env.ADMIN_SESSION_SECRET || 'dev-insecure-dairy-session-secret-change-me';
+  const secret = process.env.ADMIN_SESSION_SECRET;
+  if (secret && secret.length > 0) return secret;
+  // Fail closed in production: refuse to sign/verify sessions with a known,
+  // source-committed default (which would make session cookies forgeable).
+  // Only admin auth paths hit this; the public site is unaffected.
+  if (process.env.NODE_ENV === 'production') {
+    throw new Error(
+      'ADMIN_SESSION_SECRET is not configured. Set it as a Worker secret ' +
+        '(wrangler secret put ADMIN_SESSION_SECRET) before using the admin panel.'
+    );
+  }
+  // Stable dev-only fallback so local sessions survive reloads.
+  return 'dev-insecure-dairy-session-secret-change-me';
 }
 
 /** Constant-time string comparison that avoids leaking length via early exit. */
@@ -109,8 +119,12 @@ export const SESSION_MAX_AGE = SESSION_TTL_SECONDS;
 /**
  * Guard for admin route handlers. Reads the session cookie and verifies it.
  * Returns true only for an authenticated admin.
+ *
+ * In Next.js 15 `cookies()` is async, so this guard is async and callers must
+ * await it.
  */
-export function isAuthenticatedRequest(): boolean {
-  const token = cookies().get(SESSION_COOKIE)?.value;
+export async function isAuthenticatedRequest(): Promise<boolean> {
+  const cookieStore = await cookies();
+  const token = cookieStore.get(SESSION_COOKIE)?.value;
   return verifySessionToken(token) !== null;
 }

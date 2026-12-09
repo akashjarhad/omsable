@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState, use } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { useTranslations } from 'next-intl';
@@ -10,11 +10,17 @@ import { isPhoneActive, getPhoneCallUrl } from '@/lib/whatsapp';
 import { ContactPromptModal } from '@/components/layout/ContactPromptModal';
 import { LicenseBadge } from '@/components/common/LicenseBadge';
 
-export default function AboutPage({
-  params: { locale },
-}: {
-  params: { locale: 'mr' | 'en' };
-}) {
+export default function AboutPage(
+  props: {
+    params: Promise<{ locale: 'mr' | 'en' }>;
+  }
+) {
+  const params = use(props.params);
+
+  const {
+    locale
+  } = params;
+
   const t = useTranslations('about');
   const tCommon = useTranslations('common');
   const isMr = locale === 'mr';

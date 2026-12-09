@@ -9,8 +9,8 @@ import { siteConfig } from '@/config/site';
 
 export const dynamic = 'force-dynamic';
 
-export function generateStaticParams() {
-  const allProds = getAllProducts();
+export async function generateStaticParams() {
+  const allProds = await getAllProducts();
   const params: { locale: string; slug: string }[] = [];
   locales.forEach((locale) => {
     allProds.forEach((product) => {
@@ -20,12 +20,19 @@ export function generateStaticParams() {
   return params;
 }
 
-export async function generateMetadata({
-  params: { locale, slug },
-}: {
-  params: { locale: string; slug: string };
-}): Promise<Metadata> {
-  const product = getProductBySlug(slug);
+export async function generateMetadata(
+  props: {
+    params: Promise<{ locale: string; slug: string }>;
+  }
+): Promise<Metadata> {
+  const params = await props.params;
+
+  const {
+    locale,
+    slug
+  } = params;
+
+  const product = await getProductBySlug(slug);
   if (!product) return {};
 
   const isMr = locale === 'mr';
@@ -50,14 +57,21 @@ export async function generateMetadata({
   };
 }
 
-export default function ProductDetailPage({
-  params: { locale, slug },
-}: {
-  params: { locale: 'mr' | 'en'; slug: string };
-}) {
+export default async function ProductDetailPage(
+  props: {
+    params: Promise<{ locale: 'mr' | 'en'; slug: string }>;
+  }
+) {
+  const params = await props.params;
+
+  const {
+    locale,
+    slug
+  } = params;
+
   setRequestLocale(locale);
 
-  const product = getProductBySlug(slug);
+  const product = await getProductBySlug(slug);
   if (!product) {
     notFound();
     return null;
@@ -66,7 +80,7 @@ export default function ProductDetailPage({
   const currentCategory = product.category;
   const currentId = product.id;
 
-  const relatedProducts = getAllProducts()
+  const relatedProducts = (await getAllProducts())
     .filter((p) => p.category === currentCategory && p.id !== currentId)
     .slice(0, 3);
 

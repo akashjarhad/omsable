@@ -5,11 +5,17 @@ import { Building2, CheckCircle2, Truck, ShieldCheck, Clock, Award } from 'lucid
 import { siteConfig } from '@/config/site';
 import { WholesaleInquiryForm } from '@/components/wholesale/WholesaleInquiryForm';
 
-export async function generateMetadata({
-  params: { locale },
-}: {
-  params: { locale: string };
-}): Promise<Metadata> {
+export async function generateMetadata(
+  props: {
+    params: Promise<{ locale: string }>;
+  }
+): Promise<Metadata> {
+  const params = await props.params;
+
+  const {
+    locale
+  } = params;
+
   const isMr = locale === 'mr';
   return {
     title: isMr ? 'घाऊक व व्यावसायिक दुग्ध पुरवठा' : 'Wholesale & Bulk Dairy Supply',
@@ -19,11 +25,17 @@ export async function generateMetadata({
   };
 }
 
-export default function WholesalePage({
-  params: { locale },
-}: {
-  params: { locale: 'mr' | 'en' };
-}) {
+export default async function WholesalePage(
+  props: {
+    params: Promise<{ locale: 'mr' | 'en' }>;
+  }
+) {
+  const params = await props.params;
+
+  const {
+    locale
+  } = params;
+
   setRequestLocale(locale);
   const isMr = locale === 'mr';
 

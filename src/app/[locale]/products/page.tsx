@@ -7,11 +7,17 @@ import { siteConfig } from '@/config/site';
 
 export const dynamic = 'force-dynamic';
 
-export async function generateMetadata({
-  params: { locale },
-}: {
-  params: { locale: string };
-}): Promise<Metadata> {
+export async function generateMetadata(
+  props: {
+    params: Promise<{ locale: string }>;
+  }
+): Promise<Metadata> {
+  const params = await props.params;
+
+  const {
+    locale
+  } = params;
+
   const isMr = locale === 'mr';
   return {
     title: isMr ? 'आमची दुग्ध उत्पादने' : 'Our Dairy Products',
@@ -21,14 +27,20 @@ export async function generateMetadata({
   };
 }
 
-export default function ProductsPage({
-  params: { locale },
-}: {
-  params: { locale: 'mr' | 'en' };
-}) {
+export default async function ProductsPage(
+  props: {
+    params: Promise<{ locale: 'mr' | 'en' }>;
+  }
+) {
+  const params = await props.params;
+
+  const {
+    locale
+  } = params;
+
   setRequestLocale(locale);
   const isMr = locale === 'mr';
-  const products = getAllProducts();
+  const products = await getAllProducts();
 
   return (
     <div className="py-12 lg:py-16">

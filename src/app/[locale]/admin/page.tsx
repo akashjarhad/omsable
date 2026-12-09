@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, use } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import {
@@ -53,10 +53,16 @@ type ProfileForm = {
 };
 
 interface AdminPageProps {
-  params: { locale: 'mr' | 'en' };
+  params: Promise<{ locale: 'mr' | 'en' }>;
 }
 
-export default function AdminPage({ params: { locale } }: AdminPageProps) {
+export default function AdminPage(props: AdminPageProps) {
+  const params = use(props.params);
+
+  const {
+    locale
+  } = params;
+
   const isMr = locale === 'mr';
 
   // Auth state (server-verified via HTTP-only session cookie)

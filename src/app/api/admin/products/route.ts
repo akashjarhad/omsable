@@ -23,9 +23,9 @@ function unauthorized() {
 }
 
 export async function GET() {
-  if (!isAuthenticatedRequest()) return unauthorized();
+  if (!(await isAuthenticatedRequest())) return unauthorized();
   try {
-    const products = getAllProducts();
+    const products = await getAllProducts();
     return NextResponse.json({ success: true, products });
   } catch (error: any) {
     return NextResponse.json({ success: false, error: error.message }, { status: 500 });
@@ -33,7 +33,7 @@ export async function GET() {
 }
 
 export async function POST(req: NextRequest) {
-  if (!isAuthenticatedRequest()) return unauthorized();
+  if (!(await isAuthenticatedRequest())) return unauthorized();
   try {
     const body = await req.json();
 
@@ -62,7 +62,7 @@ export async function POST(req: NextRequest) {
       other: '/images/products/pure-dairy-khoya.jpg',
     };
 
-    const newProduct = addProduct({
+    const newProduct = await addProduct({
       nameEn: body.nameEn.trim(),
       nameMr: body.nameMr.trim(),
       shortDescriptionEn: body.shortDescriptionEn?.trim() || body.nameEn,
@@ -93,7 +93,7 @@ export async function POST(req: NextRequest) {
 }
 
 export async function PUT(req: NextRequest) {
-  if (!isAuthenticatedRequest()) return unauthorized();
+  if (!(await isAuthenticatedRequest())) return unauthorized();
   try {
     const body = await req.json();
     const { id, action, ...updates } = body;
@@ -103,7 +103,7 @@ export async function PUT(req: NextRequest) {
     }
 
     if (action === 'toggle-availability') {
-      const toggled = toggleProductAvailability(id);
+      const toggled = await toggleProductAvailability(id);
       if (!toggled) {
         return NextResponse.json({ success: false, error: 'Product not found.' }, { status: 404 });
       }
@@ -121,7 +121,7 @@ export async function PUT(req: NextRequest) {
       updates.price = updates.price !== null && updates.price !== '' ? Number(updates.price) : null;
     }
 
-    const updated = updateProduct(id, updates);
+    const updated = await updateProduct(id, updates);
     if (!updated) {
       return NextResponse.json({ success: false, error: 'Product not found.' }, { status: 404 });
     }
@@ -133,7 +133,7 @@ export async function PUT(req: NextRequest) {
 }
 
 export async function DELETE(req: NextRequest) {
-  if (!isAuthenticatedRequest()) return unauthorized();
+  if (!(await isAuthenticatedRequest())) return unauthorized();
   try {
     const { searchParams } = new URL(req.url);
     const id = searchParams.get('id');
@@ -142,7 +142,7 @@ export async function DELETE(req: NextRequest) {
       return NextResponse.json({ success: false, error: 'Product ID is required.' }, { status: 400 });
     }
 
-    const deleted = deleteProduct(id);
+    const deleted = await deleteProduct(id);
     if (!deleted) {
       return NextResponse.json({ success: false, error: 'Product not found or delete failed.' }, { status: 404 });
     }

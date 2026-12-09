@@ -13,16 +13,16 @@ function unauthorized() {
 }
 
 export async function GET() {
-  if (!isAuthenticatedRequest()) return unauthorized();
+  if (!(await isAuthenticatedRequest())) return unauthorized();
   try {
-    return NextResponse.json({ success: true, profile: getSiteProfile() });
+    return NextResponse.json({ success: true, profile: await getSiteProfile() });
   } catch (error: any) {
     return NextResponse.json({ success: false, error: error.message }, { status: 500 });
   }
 }
 
 export async function PUT(req: NextRequest) {
-  if (!isAuthenticatedRequest()) return unauthorized();
+  if (!(await isAuthenticatedRequest())) return unauthorized();
   try {
     const body = await req.json();
 
@@ -43,7 +43,7 @@ export async function PUT(req: NextRequest) {
       );
     }
 
-    const updated = updateSiteProfile(body);
+    const updated = await updateSiteProfile(body);
     return NextResponse.json({ success: true, profile: updated });
   } catch (error: any) {
     return NextResponse.json({ success: false, error: error.message }, { status: 500 });

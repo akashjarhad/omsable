@@ -4,11 +4,17 @@ import { setRequestLocale } from 'next-intl/server';
 import { ShieldCheck, AlertCircle, FileText } from 'lucide-react';
 import { siteConfig } from '@/config/site';
 
-export async function generateMetadata({
-  params: { locale },
-}: {
-  params: { locale: string };
-}): Promise<Metadata> {
+export async function generateMetadata(
+  props: {
+    params: Promise<{ locale: string }>;
+  }
+): Promise<Metadata> {
+  const params = await props.params;
+
+  const {
+    locale
+  } = params;
+
   const isMr = locale === 'mr';
   return {
     title: isMr ? 'गोपनीयता धोरण (Privacy Policy)' : 'Privacy Policy',
@@ -18,11 +24,17 @@ export async function generateMetadata({
   };
 }
 
-export default function PrivacyPage({
-  params: { locale },
-}: {
-  params: { locale: 'mr' | 'en' };
-}) {
+export default async function PrivacyPage(
+  props: {
+    params: Promise<{ locale: 'mr' | 'en' }>;
+  }
+) {
+  const params = await props.params;
+
+  const {
+    locale
+  } = params;
+
   setRequestLocale(locale);
   const isMr = locale === 'mr';
   const farmName = isMr ? siteConfig.farmNameMr : siteConfig.farmNameEn;

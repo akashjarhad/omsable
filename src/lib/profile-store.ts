@@ -2,15 +2,23 @@ import fs from 'fs';
 import path from 'path';
 import { SiteConfig } from '@/types';
 import defaultProfile from '@/data/site-profile.json';
+import { getDataKV } from './cloudflare-kv';
 
 /**
  * Server-side persistence for the editable farm profile.
  *
  * The admin edits these business details (name, contact, address, hours,
- * social, FSSAI). They are stored in src/data/site-profile.json, which is also
- * the build-time source for `siteConfig`, so edits propagate across the site.
+ * social, FSSAI). Storage resolution order:
+ *   1. Cloudflare KV (binding `OMSABLE_DATA`) — durable in production on Workers.
+ *   2. Local filesystem (src/data/site-profile.json) — Node dev/build.
+ *   3. Bundled default import — always available.
+ *
+ * `src/config/site.ts` imports the JSON directly as the build-time `siteConfig`
+ * default used by client components; the admin API always returns the live
+ * (KV/fs) values.
  */
 
+const KV_KEY = 'site-profile';
 const dataFilePath = path.join(process.cwd(), 'src', 'data', 'site-profile.json');
 
 /** Fields the admin is allowed to edit. The rest stay as-is. */
@@ -70,7 +78,7 @@ function sanitizeUrl(raw: unknown, previous: string): string {
   return previous;
 }
 
-function readRawProfile(): SiteConfig {
+function readFsProfile(): SiteConfig | null {
   try {
     if (fs.existsSync(dataFilePath)) {
       const content = fs.readFileSync(dataFilePath, 'utf8');
@@ -79,10 +87,37 @@ function readRawProfile(): SiteConfig {
   } catch (error) {
     console.error('Failed to read site-profile.json:', error);
   }
-  return defaultProfile as SiteConfig;
+  return null;
 }
 
-export function getSiteProfile(): SiteConfig {
+async function readRawProfile(): Promise<SiteConfig> {
+  const kv = await getDataKV();
+  if (kv) {
+    const raw = await kv.get(KV_KEY);
+    if (raw) {
+      try {
+        return { ...(defaultProfile as SiteConfig), ...(JSON.parse(raw) as Partial<SiteConfig>) };
+      } catch (error) {
+        console.error('Failed to parse profile from KV:', error);
+      }
+    }
+    const initial = readFsProfile() ?? (defaultProfile as SiteConfig);
+    await kv.put(KV_KEY, JSON.stringify(initial));
+    return initial;
+  }
+  return readFsProfile() ?? (defaultProfile as SiteConfig);
+}
+
+async function writeRawProfile(profile: SiteConfig): Promise<void> {
+  const kv = await getDataKV();
+  if (kv) {
+    await kv.put(KV_KEY, JSON.stringify(profile));
+    return;
+  }
+  fs.writeFileSync(dataFilePath, JSON.stringify(profile, null, 2), 'utf8');
+}
+
+export async function getSiteProfile(): Promise<SiteConfig> {
   return readRawProfile();
 }
 
@@ -90,8 +125,8 @@ export function getSiteProfile(): SiteConfig {
  * Apply a partial, sanitized update to the farm profile and persist it.
  * Only known editable fields are accepted; unknown keys are ignored.
  */
-export function updateSiteProfile(patch: Partial<EditableProfile>): SiteConfig {
-  const current = readRawProfile();
+export async function updateSiteProfile(patch: Partial<EditableProfile>): Promise<SiteConfig> {
+  const current = await readRawProfile();
   const next: SiteConfig = { ...current };
 
   for (const field of EDITABLE_STRING_FIELDS) {
@@ -131,6 +166,6 @@ export function updateSiteProfile(patch: Partial<EditableProfile>): SiteConfig {
     };
   }
 
-  fs.writeFileSync(dataFilePath, JSON.stringify(next, null, 2), 'utf8');
+  await writeRawProfile(next);
   return next;
 }

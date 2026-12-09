@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState, use } from 'react';
 import Link from 'next/link';
 import { useTranslations } from 'next-intl';
 import { MapPin, Phone, MessageCircle, Clock, Building2, User, Mail, AlertCircle, ArrowUpRight, Share2 } from 'lucide-react';
@@ -9,11 +9,17 @@ import { isPhoneActive, isWhatsAppActive, getPhoneCallUrl, getWhatsAppUrl } from
 import { ContactPromptModal } from '@/components/layout/ContactPromptModal';
 import { LicenseBadge } from '@/components/common/LicenseBadge';
 
-export default function ContactPage({
-  params: { locale },
-}: {
-  params: { locale: 'mr' | 'en' };
-}) {
+export default function ContactPage(
+  props: {
+    params: Promise<{ locale: 'mr' | 'en' }>;
+  }
+) {
+  const params = use(props.params);
+
+  const {
+    locale
+  } = params;
+
   const t = useTranslations('contact');
   const tCommon = useTranslations('common');
   const isMr = locale === 'mr';

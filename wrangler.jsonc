@@ -4,12 +4,23 @@
   "name": "dairy-farm-portfolio",
   "compatibility_date": "2026-12-07",
   "compatibility_flags": [
+    "nodejs_compat",
     "global_fetch_strictly_public"
   ],
   "assets": {
     "directory": ".open-next/assets",
     "binding": "ASSETS"
   },
+  // Durable storage for admin-editable products & farm profile on Workers.
+  // Create the namespace once with:
+  //   npx wrangler kv namespace create OMSABLE_DATA
+  // then paste the returned id below (and a preview_id for `wrangler dev`).
+  "kv_namespaces": [
+    {
+      "binding": "OMSABLE_DATA",
+      "id": "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+    }
+  ],
   "services": [
     {
       "binding": "WORKER_SELF_REFERENCE",
