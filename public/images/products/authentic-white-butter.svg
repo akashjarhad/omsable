@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="100%" height="100%">
+  <defs>
+    <radialGradient id="bgButterGlow" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFFDF7" />
+      <stop offset="60%" stop-color="#FBF4E4" />
+      <stop offset="100%" stop-color="#EADBBA" />
+    </radialGradient>
+    <linearGradient id="terracottaBowl" x1="0%" y1="0%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#831843" />
+      <stop offset="30%" stop-color="#9F1239" />
+      <stop offset="70%" stop-color="#BE123C" />
+      <stop offset="100%" stop-color="#701A75" />
+    </linearGradient>
+    <linearGradient id="whiteButter" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="80%" stop-color="#FCFBF7" />
+      <stop offset="100%" stop-color="#F3EFE3" />
+    </linearGradient>
+    <filter id="butterShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#8B5130" flood-opacity="0.22" />
+    </filter>
+  </defs>
+
+  <rect width="600" height="450" fill="url(#bgButterGlow)" rx="16" />
+
+  <!-- Wooden Surface -->
+  <ellipse cx="300" cy="380" rx="240" ry="36" fill="#8B5130" opacity="0.14" />
+  <ellipse cx="300" cy="370" rx="220" ry="30" fill="#B45309" opacity="0.2" />
+
+  <!-- Terracotta / Clay Bowl for White Butter -->
+  <g transform="translate(130, 160)" filter="url(#butterShadow)">
+    <ellipse cx="170" cy="180" rx="140" ry="25" fill="#4C0519" opacity="0.3" />
+    <!-- Bowl Body -->
+    <path d="M 30 70 Q 20 160 170 160 Q 320 160 310 70 Z" fill="url(#terracottaBowl)" />
+    <!-- Bowl Rim -->
+    <ellipse cx="170" cy="70" rx="140" ry="32" fill="url(#terracottaBowl)" />
+    <ellipse cx="170" cy="68" rx="130" ry="28" fill="#4C0519" />
+
+    <!-- Traditional Earthen Clay Bands -->
+    <path d="M 50 100 Q 170 140 290 100" stroke="#FDE68A" stroke-width="3" fill="none" opacity="0.8" />
+  </g>
+
+  <!-- Luscious Mounds of Pure Fresh White Butter (ताज्या लोण्याचा गोळा) -->
+  <g transform="translate(160, 110)" filter="url(#butterShadow)">
+    <!-- Base Butter Mound Layer -->
+    <ellipse cx="140" cy="120" rx="110" ry="40" fill="url(#whiteButter)" />
+
+    <!-- Central High Mound of Butter -->
+    <circle cx="140" cy="75" r="65" fill="url(#whiteButter)" />
+    <circle cx="105" cy="85" r="45" fill="url(#whiteButter)" />
+    <circle cx="180" cy="80" r="50" fill="url(#whiteButter)" />
+    <circle cx="140" cy="45" r="38" fill="url(#whiteButter)" />
+
+    <!-- Hand-churned Cream Texture & Dips (हाताने काढलेले मऊ लोणी) -->
+    <path d="M 90 70 Q 120 90 150 65 Q 180 85 200 65" stroke="#EDE8D8" stroke-width="4" fill="none" opacity="0.7" stroke-linecap="round" />
+    <path d="M 110 50 Q 135 65 160 48" stroke="#EDE8D8" stroke-width="3" fill="none" opacity="0.8" stroke-linecap="round" />
+    
+    <!-- Droplets of Fresh Buttermilk / Taak Beading on Butter Surface -->
+    <circle cx="115" cy="40" r="4.5" fill="#FEF08A" opacity="0.9" />
+    <circle cx="165" cy="55" r="5.5" fill="#FEF08A" opacity="0.9" />
+    <circle cx="140" cy="100" r="4" fill="#FEF08A" opacity="0.8" />
+    <circle cx="85" cy="95" r="3.5" fill="#FEF08A" opacity="0.8" />
+
+    <!-- Fresh Green Tulsi / Mint Leaf on Top of Butter -->
+    <g transform="translate(138, 25)">
+      <ellipse cx="0" cy="0" rx="14" ry="7" fill="#15803D" transform="rotate(-30)" />
+      <path d="M -12 6 L 12 -6" stroke="#86EFAC" stroke-width="1.5" />
+    </g>
+  </g>
+
+  <!-- Tag: अस्सल घरगुती पांढरे लोणी -->
+  <g transform="translate(24, 24)">
+    <rect x="0" y="0" width="220" height="34" rx="17" fill="#831843" stroke="#D79B42" stroke-width="1.5" />
+    <text x="110" y="22" text-anchor="middle" font-family="'Mukta', sans-serif" font-weight="700" font-size="13" fill="#FFFDF5">
+      ★ अस्सल घरगुती पांढरे लोणी
+    </text>
+  </g>
+</svg>

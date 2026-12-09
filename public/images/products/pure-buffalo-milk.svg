@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="100%" height="100%">
+  <defs>
+    <radialGradient id="bgBuffGlow" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDFBF7" />
+      <stop offset="60%" stop-color="#F2EFE8" />
+      <stop offset="100%" stop-color="#D9D4C7" />
+    </radialGradient>
+    <linearGradient id="brassDark" x1="0%" y1="0%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#805300" />
+      <stop offset="30%" stop-color="#E5C158" />
+      <stop offset="55%" stop-color="#FFDF85" />
+      <stop offset="75%" stop-color="#FFFFFF" />
+      <stop offset="90%" stop-color="#B8860B" />
+      <stop offset="100%" stop-color="#593B03" />
+    </linearGradient>
+    <linearGradient id="thickMilk" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="70%" stop-color="#FAF8F5" />
+      <stop offset="100%" stop-color="#EFEBE0" />
+    </linearGradient>
+    <filter id="buffShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#3D372E" flood-opacity="0.2" />
+    </filter>
+  </defs>
+
+  <rect width="600" height="450" fill="url(#bgBuffGlow)" rx="16" />
+
+  <!-- Wooden Surface -->
+  <ellipse cx="300" cy="380" rx="240" ry="36" fill="#8B5130" opacity="0.12" />
+  <ellipse cx="300" cy="370" rx="230" ry="30" fill="#A86E45" opacity="0.25" />
+
+  <!-- Large Wide-Mouth Brass Kadai / Milk Pan with Thick Layer of Malai (मलाई) -->
+  <g transform="translate(100, 160)" filter="url(#buffShadow)">
+    <ellipse cx="180" cy="180" rx="140" ry="25" fill="#422904" opacity="0.4" />
+    <!-- Pan Body -->
+    <path d="M 40 100 Q 30 170 180 170 Q 330 170 320 100 Z" fill="url(#brassDark)" />
+    <!-- Pan Rim -->
+    <ellipse cx="180" cy="100" rx="140" ry="35" fill="url(#brassDark)" />
+    
+    <!-- Thick Creamy Milk with Wrinkled Golden Cream Layer (घट्ट साय / मलाई) -->
+    <ellipse cx="180" cy="102" rx="130" ry="30" fill="url(#thickMilk)" />
+    <!-- Wrinkled Cream Skin Swirls -->
+    <path d="M 80 105 Q 140 115 220 100 Q 270 108 290 102" stroke="#FDE68A" stroke-width="4.5" fill="none" opacity="0.8" />
+    <path d="M 100 115 Q 170 122 250 112" stroke="#FDE68A" stroke-width="3.5" fill="none" opacity="0.75" />
+    <path d="M 130 92 Q 190 98 240 90" stroke="#FFFBEB" stroke-width="3" fill="none" opacity="0.8" />
+
+    <!-- Brass Handles on Side -->
+    <circle cx="35" cy="95" r="16" fill="none" stroke="url(#brassDark)" stroke-width="8" />
+    <circle cx="325" cy="95" r="16" fill="none" stroke="url(#brassDark)" stroke-width="8" />
+  </g>
+
+  <!-- Brass Measure Can Pouring Milk (माप) -->
+  <g transform="translate(360, 50)" filter="url(#buffShadow)">
+    <!-- Measure Dipper (अर्धा लिटर / १ लिटर माप) tilted -->
+    <g transform="rotate(-38 80 120)">
+      <rect x="50" y="60" width="60" height="90" rx="10" fill="url(#brassDark)" />
+      <ellipse cx="80" cy="60" rx="30" ry="10" fill="#FFFBEB" />
+      <line x1="80" y1="50" x2="80" y2="-40" stroke="url(#brassDark)" stroke-width="8" stroke-linecap="round" />
+      <ellipse cx="80" cy="-40" rx="14" ry="7" fill="url(#brassDark)" />
+    </g>
+
+    <!-- Thick Stream of Buffalo Milk Pouring down -->
+    <path d="M 20 140 Q 5 190 0 240 Q -10 240 5 190 Q 25 140 20 140 Z" fill="url(#thickMilk)" />
+    <circle cx="-5" cy="245" r="6" fill="#FFFFFF" />
+    <circle cx="10" cy="235" r="5" fill="#FFFFFF" />
+  </g>
+
+  <!-- Tag: ७+ फॅट उच्च दर्जाचे म्हशीचे दूध -->
+  <g transform="translate(24, 24)">
+    <rect x="0" y="0" width="220" height="34" rx="17" fill="#1C1917" stroke="#D79B42" stroke-width="1.5" />
+    <text x="110" y="22" text-anchor="middle" font-family="'Mukta', sans-serif" font-weight="700" font-size="13" fill="#FFFDF5">
+      ★ घट्ट मलाईदार म्हशीचे दूध (7+ FAT)
+    </text>
+  </g>
+</svg>

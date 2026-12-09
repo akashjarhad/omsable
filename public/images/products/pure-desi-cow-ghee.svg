@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <radialGradient id="bgGlow" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFFDF5" />
+      <stop offset="60%" stop-color="#FDF3DA" />
+      <stop offset="100%" stop-color="#EED8A7" />
+    </radialGradient>
+
+    <!-- Golden Ghee Gradients -->
+    <linearGradient id="gheeLiquid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF3B0" />
+      <stop offset="35%" stop-color="#FCD34D" />
+      <stop offset="70%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#B45309" />
+    </linearGradient>
+
+    <!-- Glass Jar Refraction -->
+    <linearGradient id="glassShine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.6" />
+      <stop offset="25%" stop-color="#FFFFFF" stop-opacity="0.1" />
+      <stop offset="75%" stop-color="#FFFFFF" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.4" />
+    </linearGradient>
+
+    <!-- Brass Bowl Gradient -->
+    <linearGradient id="brassGlow" x1="0%" y1="0%" x2="100%" y2="60%">
+      <stop offset="0%" stop-color="#996515" />
+      <stop offset="30%" stop-color="#F3E5AB" />
+      <stop offset="55%" stop-color="#DAA520" />
+      <stop offset="75%" stop-color="#FFFFFF" />
+      <stop offset="90%" stop-color="#B8860B" />
+      <stop offset="100%" stop-color="#5B3A04" />
+    </linearGradient>
+
+    <!-- Wood Spoon Gradient -->
+    <linearGradient id="woodGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B4513" />
+      <stop offset="50%" stop-color="#A0522D" />
+      <stop offset="100%" stop-color="#5C2909" />
+    </linearGradient>
+
+    <filter id="jarShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#8B5130" flood-opacity="0.25" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="450" fill="url(#bgGlow)" rx="16" />
+
+  <!-- Traditional Circular Rangoli Pattern in Background -->
+  <g transform="translate(300, 220)" opacity="0.18">
+    <circle cx="0" cy="0" r="160" fill="none" stroke="#8B5130" stroke-width="1.5" stroke-dasharray="6,4" />
+    <circle cx="0" cy="0" r="130" fill="none" stroke="#D79B42" stroke-width="2" />
+    <circle cx="0" cy="0" r="90" fill="none" stroke="#8B5130" stroke-width="1.5" stroke-dasharray="4,4" />
+  </g>
+
+  <!-- Wooden Cutting Board / Riser Base -->
+  <ellipse cx="300" cy="380" rx="230" ry="42" fill="#3D1D09" opacity="0.15" />
+  <ellipse cx="300" cy="370" rx="220" ry="34" fill="#C28D59" />
+  <ellipse cx="300" cy="365" rx="220" ry="32" fill="#DEC09A" />
+
+  <!-- Large Glass Ghee Jar -->
+  <g transform="translate(140, 110)" filter="url(#jarShadow)">
+    <!-- Jar Base & Ghee Body -->
+    <rect x="30" y="80" width="160" height="170" rx="28" fill="url(#gheeLiquid)" />
+    <!-- Granulated Texture Details (दाणेदार तूप) -->
+    <g opacity="0.35">
+      <circle cx="60" cy="140" r="3" fill="#FFFBEB" />
+      <circle cx="85" cy="120" r="2.5" fill="#FFFBEB" />
+      <circle cx="120" cy="135" r="3.5" fill="#FFFBEB" />
+      <circle cx="150" cy="160" r="3" fill="#FFFBEB" />
+      <circle cx="75" cy="180" r="4" fill="#FFFBEB" />
+      <circle cx="110" cy="195" r="3" fill="#FFFBEB" />
+      <circle cx="140" cy="210" r="3.5" fill="#FFFBEB" />
+      <circle cx="80" cy="225" r="3" fill="#FFFBEB" />
+    </g>
+
+    <!-- Glass Jar Outer Outline & Specular Highlight -->
+    <rect x="26" y="75" width="168" height="180" rx="32" fill="url(#glassShine)" stroke="#FFFFFF" stroke-width="2.5" opacity="0.85" />
+    <line x1="42" y1="95" x2="42" y2="235" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.7" />
+    <line x1="52" y1="105" x2="52" y2="215" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.5" />
+
+    <!-- Jar Neck -->
+    <rect x="55" y="45" width="110" height="32" fill="url(#glassShine)" stroke="#FFFFFF" stroke-width="2" rx="4" />
+    <ellipse cx="110" cy="45" rx="55" ry="12" fill="url(#gheeLiquid)" />
+
+    <!-- Traditional Cloth / Jute Tied Lid with Golden String -->
+    <path d="M 40 40 Q 110 25 180 40 Q 170 70 160 70 Q 110 65 60 70 Q 50 70 40 40 Z" fill="#EADBC8" stroke="#C9B6A0" stroke-width="2" />
+    <!-- Red/Gold Sacred String (कलावा / नाडा) -->
+    <ellipse cx="110" cy="62" rx="54" ry="7" fill="none" stroke="#DC2626" stroke-width="3.5" />
+    <ellipse cx="110" cy="65" rx="54" ry="7" fill="none" stroke="#F59E0B" stroke-width="2.5" />
+
+    <!-- Traditional Kraft Label on Jar -->
+    <rect x="52" y="130" width="116" height="75" rx="8" fill="#FFFDF8" stroke="#D79B42" stroke-width="1.5" />
+    <text x="110" y="152" text-anchor="middle" font-family="'Mukta', sans-serif" font-weight="800" font-size="12" fill="#8B5130">
+      त्रिमूर्ती डेअरी
+    </text>
+    <text x="110" y="174" text-anchor="middle" font-family="'Mukta', sans-serif" font-weight="900" font-size="17" fill="#31513B">
+      शुद्ध गावरान तूप
+    </text>
+    <text x="110" y="193" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="8.5" fill="#D79B42" letter-spacing="1">
+      TRADITIONAL BILONA GHEE
+    </text>
+  </g>
+
+  <!-- Brass Bowl with Liquid Golden Ghee in Foreground -->
+  <g transform="translate(330, 210)" filter="url(#jarShadow)">
+    <!-- Brass Bowl Outer -->
+    <path d="M 30 70 Q 20 140 110 140 Q 200 140 190 70 Z" fill="url(#brassGlow)" />
+    <!-- Bowl Rim -->
+    <ellipse cx="110" cy="70" rx="80" ry="24" fill="url(#brassGlow)" />
+    <!-- Molten Golden Ghee Surface in Bowl -->
+    <ellipse cx="110" cy="73" rx="72" ry="20" fill="url(#gheeLiquid)" />
+    <ellipse cx="105" cy="72" rx="50" ry="12" fill="#FEF08A" opacity="0.6" />
+
+    <!-- Wooden Spoon Resting in Bowl with Ghee Dripping -->
+    <g transform="rotate(-32 110 70)">
+      <path d="M 100 -60 L 112 -60 L 110 80 L 102 80 Z" fill="url(#woodGrad)" rx="3" />
+      <ellipse cx="106" cy="85" rx="20" ry="28" fill="url(#woodGrad)" />
+      <!-- Golden Ghee Spoon Coating -->
+      <ellipse cx="106" cy="88" rx="16" ry="22" fill="url(#gheeLiquid)" />
+      <circle cx="104" cy="82" r="5" fill="#FEF08A" opacity="0.8" />
+    </g>
+
+    <!-- Droplet of Pure Ghee Falling -->
+    <path d="M 125 155 Q 120 175 125 185 Q 135 185 130 155 Z" fill="url(#gheeLiquid)" />
+    <circle cx="127" cy="180" r="3.5" fill="#FEF08A" />
+  </g>
+
+  <!-- Top Badge: १००% पारंपरिक बिलोना तूप -->
+  <g transform="translate(24, 24)">
+    <rect x="0" y="0" width="190" height="34" rx="17" fill="#31513B" stroke="#D79B42" stroke-width="1.5" />
+    <text x="95" y="22" text-anchor="middle" font-family="'Mukta', sans-serif" font-weight="700" font-size="13" fill="#FFFDF5">
+      ★ १००% अस्सल बिलोना तूप
+    </text>
+  </g>
+</svg>

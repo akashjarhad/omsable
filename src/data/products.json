@@ -1,0 +1,303 @@
+[
+  {
+    "id": "prod-ghee-01",
+    "slug": "pure-desi-cow-ghee",
+    "nameEn": "Pure Desi Cow Ghee (Bilona)",
+    "nameMr": "अस्सल गावरान साजूक तूप (बिलोना)",
+    "shortDescriptionEn": "Golden, granular A2 cow ghee prepared using the traditional wooden Bilona churning method.",
+    "shortDescriptionMr": "लाकडी रवीने घुसळलेल्या लोण्यापासून पारंपरिक पद्धतीने कढवलेले सुवासिक दाणेदार साजूक तूप.",
+    "descriptionEn": "Prepared following authentic Vedic Bilona rituals: whole milk is cultured into curd, churned with wooden bilona in earthen pots to separate makkhan (butter), and slow-simmered on low flame. Rich in aroma, golden granules, and natural vitamins.",
+    "descriptionMr": "पूर्ण दुधाचे दही बनवून, लाकडी रवीने घुसळून, लोणी वेगळे करून मंद आचेवर कढवलेले पारंपरिक साजूक तूप. अप्रतिम सुगंध, अस्सल दाणेदार पोत आणि १००% शुद्धता.",
+    "category": "ghee",
+    "images": [
+      "/images/products/pure-desi-cow-ghee.jpg",
+      "/images/products/pure-desi-cow-ghee.svg"
+    ],
+    "packSizes": [
+      "250 ml Glass Jar",
+      "500 ml Glass Jar",
+      "1 Litre Glass Jar",
+      "5 Litre Bulk Tin"
+    ],
+    "price": null,
+    "priceUnit": "per Litre",
+    "available": true,
+    "featured": true,
+    "storageInformationEn": "Store in a cool dry place. Do not refrigerate. Always use a dry spoon.",
+    "storageInformationMr": "कोरड्या व थंड जागेत ठेवा. फ्रिजमध्ये ठेवू नका. नेहमी कोरड्या चमच्याचा वापर करा.",
+    "featuresEn": [
+      "Traditional wooden Bilona method",
+      "Granular (दाणेदार) golden texture",
+      "No chemicals, artificial essence or preservatives",
+      "Direct from our farm cattle"
+    ],
+    "featuresMr": [
+      "पारंपरिक लाकडी बिलोना मंथन पद्धत",
+      "सुवासिक व दाणेदार सुवर्ण पोत",
+      "कोणतेही केमिकल, रंग किंवा इसेन्स नाही",
+      "थेट आमच्या गोठ्यातील शुद्ध उत्पादन"
+    ]
+  },
+  {
+    "id": "prod-milk-01",
+    "slug": "fresh-desi-cow-milk",
+    "nameEn": "Fresh Desi Cow Milk",
+    "nameMr": "ताजे देशी गायीचे दूध",
+    "shortDescriptionEn": "Pure, fresh farm-direct cow milk delivered within hours of morning and evening milking.",
+    "shortDescriptionMr": "सकाळ-संध्याकाळच्या धारोष्ण दुधाची थेट फार्मवरून शुद्ध आणि ताजी डिलिव्हरी.",
+    "descriptionEn": "Collected twice daily from healthy, well-cared cows in open-paddock farm environments. Instantly chilled at 4°C to preserve peak freshness and taste with zero water adulteration.",
+    "descriptionMr": "आमच्या शेतातील निरोगी देशी गायींचे ताजे दूध सकाळी आणि संध्याकाळी गोळा केले जाते. दुधाची ताजी चव टिकवण्यासाठी तातडीने चिल्लिंग युनिटमध्ये थंड केले जाते. भेसळमुक्त व शुद्ध दूध.",
+    "category": "milk",
+    "images": [
+      "/images/products/fresh-cow-milk.jpg",
+      "/images/products/fresh-cow-milk.svg"
+    ],
+    "packSizes": [
+      "500 ml",
+      "1 Litre",
+      "Daily Subscription Pouch",
+      "Bulk Can (10L - 40L)"
+    ],
+    "price": null,
+    "priceUnit": "per Litre",
+    "available": true,
+    "featured": true,
+    "storageInformationEn": "Keep refrigerated below 4°C at all times. Boil thoroughly before drinking.",
+    "storageInformationMr": "४°C तापमानात फ्रिजमध्ये ठेवा. पिण्यापूर्वी व्यवस्थित उकळून घ्या.",
+    "featuresEn": [
+      "Single-source farm fresh milk",
+      "Morning & evening fresh milking",
+      "Chilled immediately for optimal freshness",
+      "Unadulterated without thickeners"
+    ],
+    "featuresMr": [
+      "थेट फार्मवरून आलेले ताजे दूध",
+      "सकाळ-संध्याकाळ ताजी धार",
+      "चिल्लिंग प्रक्रियेद्वारे ताजेपणा सुरक्षित",
+      "भेसळमुक्त व पाण्याचा अंश न जोडलेले"
+    ]
+  },
+  {
+    "id": "prod-milk-02",
+    "slug": "pure-buffalo-milk",
+    "nameEn": "Rich Buffalo Milk",
+    "nameMr": "ताजे म्हशीचे घट्ट दूध",
+    "shortDescriptionEn": "Thick, creamy high-fat buffalo milk, ideal for rich tea, basundi, kheer, and traditional sweets.",
+    "shortDescriptionMr": "चविष्ट, घट्ट आणि मलाईदार म्हशीचे दूध - चहा, बासुंदी, खीर आणि मिठाईसाठी सर्वोत्तम.",
+    "descriptionEn": "Naturally thick and rich buffalo milk with natural fat content. Favored by sweet makers (हलवाई), tea outlets, restaurants, and families who love thick cream and creamy morning tea.",
+    "descriptionMr": "नैसर्गिकरित्या घट्ट, मलाईदार आणि भरपूर फॅट असलेले म्हशीचे ताजे दूध. घट्ट मलई, चवदार चहा, बासुंदी, मिठाई तसेच घट्ट दही बनवण्यासाठी पहिली पसंती.",
+    "category": "milk",
+    "images": [
+      "/images/products/pure-buffalo-milk.jpg",
+      "/images/products/pure-buffalo-milk.svg"
+    ],
+    "packSizes": [
+      "500 ml",
+      "1 Litre",
+      "Bulk Milk Can (20L - 50L)"
+    ],
+    "price": null,
+    "priceUnit": "per Litre",
+    "available": true,
+    "featured": true,
+    "storageInformationEn": "Refrigerate immediately below 4°C. Boil within 24 hours.",
+    "storageInformationMr": "४°C तापमानावर ठेवा आणि २४ तासांच्या आत उकळून घ्या.",
+    "featuresEn": [
+      "Naturally high-fat creamy milk",
+      "Produces thick golden cream (मलाई)",
+      "Ideal for restaurants, caterers & sweet makers"
+    ],
+    "featuresMr": [
+      "नैसर्गिक उच्च फॅट व दाटपणा",
+      "घट्ट मलाई आणि अप्रतिम चव",
+      "हॉटेल, केटरर्स आणि मिठाईसाठी उत्तम"
+    ]
+  },
+  {
+    "id": "prod-paneer-01",
+    "slug": "fresh-malai-paneer",
+    "nameEn": "Fresh Farm Malai Paneer",
+    "nameMr": "ताजे मऊ मलाई पनीर",
+    "shortDescriptionEn": "Super soft, melt-in-mouth artisanal cottage cheese made from 100% pure farm milk.",
+    "shortDescriptionMr": "शंभर टक्के शुद्ध दुधापासून तयार केलेले मऊ, लुसलुशीत आणि ताजे मलाई पनीर.",
+    "descriptionEn": "Handcrafted daily using traditional lemon-curdling techniques from fresh whole milk. Free of all starches, stabilizers, or preservatives. Tender texture that absorbs gravies wonderfully.",
+    "descriptionMr": "दररोज सकाळी ताज्या दुधापासून नैसर्गिक पद्धतीने बनवले जाणारे ताजे मलाई पनीर. यात कोणताही स्टार्च, पावडर किंवा कृत्रिम घटक नसून ते अत्यंत मऊ आणि स्वादिष्ट असते.",
+    "category": "paneer",
+    "images": [
+      "/images/products/fresh-malai-paneer.jpg",
+      "/images/products/fresh-malai-paneer.svg"
+    ],
+    "packSizes": [
+      "200g Vacuum Pack",
+      "500g Fresh Pack",
+      "1 kg Block",
+      "5 kg Bulk Restaurant Block"
+    ],
+    "price": null,
+    "priceUnit": "per kg",
+    "available": true,
+    "featured": true,
+    "storageInformationEn": "Submerge in cold water and refrigerate. Change water daily for up to 4 days freshness.",
+    "storageInformationMr": "थंड पाण्यात बुडवून फ्रिजमध्ये ठेवा. दररोज पाणी बदला आणि ४ दिवसांत वापरा.",
+    "featuresEn": [
+      "100% Pure whole milk paneer",
+      "Zero starch or potato flour adulteration",
+      "Melt-in-mouth softness",
+      "High natural dairy protein"
+    ],
+    "featuresMr": [
+      "१००% शुद्ध ताज्या दुधाचे पनीर",
+      "कोणतीही स्टार्च किंवा पावडर भेसळ नाही",
+      "तोंडात विरघळणारा मऊपणा",
+      "भरपूर नैसर्गिक प्रथिने (प्रोटीन)"
+    ]
+  },
+  {
+    "id": "prod-curd-01",
+    "slug": "traditional-farm-dahi",
+    "nameEn": "Traditional Farm Dahi (Curd)",
+    "nameMr": "पारंपरिक घट्ट दही",
+    "shortDescriptionEn": "Naturally set, thick and mildly sweet curd prepared with traditional heirloom culture.",
+    "shortDescriptionMr": "पारंपरिक विरजण लावून तयार केलेले घट्ट, मलईदार आणि मंद गोडसर चवीचे दही.",
+    "descriptionEn": "Set naturally with heirloom starter culture (विरजण). Dense custard consistency with mild natural sweetness, unlike sour industrial curds.",
+    "descriptionMr": "घरगुती पारंपरिक विरजण लावून हळुवारपणे विरजलेले दही. नैसर्गिक गोडसर आणि घट्ट चव, पचनासाठी उत्तम.",
+    "category": "curd",
+    "images": [
+      "/images/products/traditional-farm-curd.jpg",
+      "/images/products/traditional-farm-curd.svg"
+    ],
+    "packSizes": [
+      "400g Tub",
+      "1 kg Bucket",
+      "5 kg Bulk Catering Bucket"
+    ],
+    "price": null,
+    "priceUnit": "per container",
+    "available": true,
+    "featured": true,
+    "storageInformationEn": "Keep refrigerated at 2°C - 5°C. Consume within 3-4 days for sweetest taste.",
+    "storageInformationMr": "२°C ते ५°C तापमानावर फ्रिजमध्ये ठेवा. गोडसर चवीसाठी ३-४ दिवसांत वापरा.",
+    "featuresEn": [
+      "Traditional heirloom starter culture",
+      "Naturally thick spoon-lift texture",
+      "Zero gelatin, pectin, or starch"
+    ],
+    "featuresMr": [
+      "पारंपरिक अस्सल विरजण",
+      "चमच्याने उचलता येईल इतके घट्ट",
+      "कोणताही स्टार्च किंवा जिलेटिन नाही"
+    ]
+  },
+  {
+    "id": "prod-butter-01",
+    "slug": "authentic-white-butter",
+    "nameEn": "Authentic White Butter (Loni)",
+    "nameMr": "अस्सल पांढरे लोणी (माखण)",
+    "shortDescriptionEn": "Traditional unsalted white butter churned from fresh curd, perfect with hot bhakri and thalipeeth.",
+    "shortDescriptionMr": "ताज्या दह्यापासून घुसळलेले अस्सल अळणी पांढरे लोणी - गरम ज्वारीची भाकरी आणि थालीपीठाची खरी शान.",
+    "descriptionEn": "Churned using traditional village techniques from fresh curd cream. Completely unsalted, free of artificial yellow food colors, and melts smoothly.",
+    "descriptionMr": "दह्याच्या सायीचे लाकडी रवीने घुसळण करून तयार केलेले ताजे पांढरे लोणी. हे लोणी पूर्णपणे अळणी असते आणि यात कोणताही पिवळा रंग किंवा केमिकल नसतो.",
+    "category": "butter",
+    "images": [
+      "/images/products/authentic-white-butter.jpg",
+      "/images/products/authentic-white-butter.svg"
+    ],
+    "packSizes": [
+      "250g Container",
+      "500g Container",
+      "1 kg Pack",
+      "Wholesale Bulk Bucket"
+    ],
+    "price": null,
+    "priceUnit": "per pack",
+    "available": true,
+    "featured": true,
+    "storageInformationEn": "Keep frozen or deeply refrigerated. Once opened, use within 7 days.",
+    "storageInformationMr": "डीप फ्रिजमध्ये ठेवा. उघडल्यानंतर ७ दिवसांच्या आत वापरा.",
+    "featuresEn": [
+      "100% Unsalted natural white butter",
+      "Pure curd-churned freshness",
+      "No added yellow dye or preservatives"
+    ],
+    "featuresMr": [
+      "१००% शुद्ध अळणी लोणी",
+      "दह्याच्या घुसळणीतून मिळालेला ताजेपणा",
+      "कोणताही कृत्रिम पिवळा रंग नाही"
+    ]
+  },
+  {
+    "id": "prod-other-01",
+    "slug": "farm-fresh-buttermilk-taak",
+    "nameEn": "Farm Fresh Buttermilk (Taak)",
+    "nameMr": "ताजे गावठी ताक",
+    "shortDescriptionEn": "Light, cooling, and digestive buttermilk prepared after churning butter.",
+    "shortDescriptionMr": "लोणी काढल्यानंतर मिळणारे हलके, पाचक आणि पोटाला थंडावा देणारे पारंपरिक ताक.",
+    "descriptionEn": "Authentic Maharashtrian Taak derived directly after churning fresh butter. Naturally low in fat, refreshing, and seasoned with roasted cumin and fresh herbs.",
+    "descriptionMr": "लोणी काढल्यानंतर मिळालेले अस्सल गावठी ताक. भाजलेले जिरे, सुंठ व कोथिंबिरीचा स्वाद. उन्हाळ्यात आणि जेवणानंतर पचनासाठी सर्वोत्तम नैसर्गिक पेय.",
+    "category": "other",
+    "images": [
+      "/images/products/farm-fresh-buttermilk.jpg",
+      "/images/products/farm-fresh-buttermilk.svg"
+    ],
+    "packSizes": [
+      "500 ml Bottle",
+      "1 Litre Bottle",
+      "10L / 20L Party Can"
+    ],
+    "price": null,
+    "priceUnit": "per bottle",
+    "available": true,
+    "featured": false,
+    "storageInformationEn": "Keep refrigerated. Shake well before drinking. Consume within 2 days.",
+    "storageInformationMr": "फ्रिजमध्ये ठेवा. पिण्यापूर्वी व्यवस्थित हलवून घ्या.",
+    "featuresEn": [
+      "Naturally low-calorie and refreshing",
+      "Authentic digestive cumin seasoning",
+      "Direct byproduct of fresh butter churning"
+    ],
+    "featuresMr": [
+      "कमी कॅलरी व नैसर्गिक थंडावा",
+      "भाजलेले जिरे आणि कोथिंबिरीचा स्वाद",
+      "लोणी काढल्यानंतरचे ताजे उत्पादन"
+    ]
+  },
+  {
+    "id": "prod-other-02",
+    "slug": "pure-dairy-khoya-mawa",
+    "nameEn": "Pure Dairy Khoya / Mawa",
+    "nameMr": "शुद्ध दुधाचा खवा (मावा)",
+    "shortDescriptionEn": "Slow-simmered, rich solid dairy khoya crafted in wide iron pans, perfect for pedhas and gulab jamuns.",
+    "shortDescriptionMr": "लोखंडी कढईत मंद आचेवर आटवून तयार केलेला अस्सल दाणेदार खवा - सणांच्या मिठाईसाठी सर्वोत्तम.",
+    "descriptionEn": "Made exclusively from full-fat farm buffalo milk by patiently boiling in heavy-bottom vessels until thickened into rich mawa. Clean, unadulterated, and without artificial thickeners.",
+    "descriptionMr": "अस्सल म्हशीच्या दुधाला मंद आचेवर आटवून बनवला जाणारा अस्सल खवा. पेढे, गुलाबजाम, बर्फी व मोदकांसाठी उत्तम. हलवाई व केटरर्ससाठी घाऊक प्रमाणात उपलब्ध.",
+    "category": "other",
+    "images": [
+      "/images/products/pure-dairy-khoya.jpg",
+      "/images/products/pure-dairy-khoya.svg"
+    ],
+    "packSizes": [
+      "500g Pack",
+      "1 kg Block",
+      "5 kg Bulk Tray",
+      "10 kg Bulk Box"
+    ],
+    "price": null,
+    "priceUnit": "per kg",
+    "available": true,
+    "featured": true,
+    "storageInformationEn": "Store in refrigerator or deep freezer. Thaw to room temperature before kneading for sweets.",
+    "storageInformationMr": "फ्रिजमध्ये किंवा डीप फ्रिजरमध्ये ठेवा. मिठाई बनवण्यापूर्वी सामान्य तापमानावर आणा.",
+    "featuresEn": [
+      "100% Pure full-cream buffalo milk",
+      "No starch or vegetable oil blending",
+      "Rich golden aroma and smooth kneading texture",
+      "Available for wholesale bulk sweet makers"
+    ],
+    "featuresMr": [
+      "१००% म्हशीच्या घट्ट दुधापासून निर्मित",
+      "कोणतीही वनस्पती तेल किंवा पिठाची भेसळ नाही",
+      "सुवासिक, मऊ आणि उत्तम मळता येणारा पोत",
+      "मिठाई उत्पादकांसाठी घाऊक दरात उपलब्ध"
+    ]
+  }
+]

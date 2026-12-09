@@ -1,0 +1,270 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="100%" height="100%">
+  <defs>
+    <!-- Sky & Sun Gradients -->
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF5E4" />
+      <stop offset="35%" stop-color="#FDE1AC" />
+      <stop offset="70%" stop-color="#FCD34D" />
+      <stop offset="100%" stop-color="#E2B867" />
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#FFFBEB" stop-opacity="1" />
+      <stop offset="40%" stop-color="#FDE68A" stop-opacity="0.8" />
+      <stop offset="70%" stop-color="#F59E0B" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Mountains & Pasture Gradients -->
+    <linearGradient id="mountainBack" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#608066" />
+      <stop offset="100%" stop-color="#3A5940" />
+    </linearGradient>
+    <linearGradient id="mountainFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3B6344" />
+      <stop offset="100%" stop-color="#24442B" />
+    </linearGradient>
+    <linearGradient id="pastureGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4E7C55" />
+      <stop offset="50%" stop-color="#335D39" />
+      <stop offset="100%" stop-color="#1B3820" />
+    </linearGradient>
+
+    <!-- Brass Gradient -->
+    <linearGradient id="brassGrad" x1="0%" y1="0%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#B8860B" />
+      <stop offset="25%" stop-color="#F5DE82" />
+      <stop offset="45%" stop-color="#ECC648" />
+      <stop offset="65%" stop-color="#FFFFFF" />
+      <stop offset="85%" stop-color="#D89E23" />
+      <stop offset="100%" stop-color="#8F6205" />
+    </linearGradient>
+
+    <!-- Terracotta / Clay Gradient -->
+    <linearGradient id="clayGrad" x1="0%" y1="0%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#6E3319" />
+      <stop offset="40%" stop-color="#B3582E" />
+      <stop offset="70%" stop-color="#D47343" />
+      <stop offset="100%" stop-color="#542512" />
+    </linearGradient>
+
+    <!-- Milk White Gradient -->
+    <linearGradient id="milkGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="80%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#E2E8F0" />
+    </linearGradient>
+
+    <!-- Cow Shading -->
+    <linearGradient id="cowCoat" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C25A2C" />
+      <stop offset="40%" stop-color="#A8441A" />
+      <stop offset="80%" stop-color="#802E0A" />
+      <stop offset="100%" stop-color="#571D05" />
+    </linearGradient>
+
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <filter id="dropShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000" flood-opacity="0.3" />
+    </filter>
+  </defs>
+
+  <!-- Sky Canvas -->
+  <rect width="800" height="1000" fill="url(#skyGrad)" />
+
+  <!-- Morning Sun Rays & Sun Core -->
+  <circle cx="400" cy="220" r="180" fill="url(#sunGlow)" />
+  <circle cx="400" cy="220" r="65" fill="#FFFBEB" filter="url(#softGlow)" />
+
+  <!-- Morning Birds -->
+  <path d="M 220 120 Q 230 110 240 120 Q 250 110 260 120" stroke="#7C5228" stroke-width="2.5" fill="none" opacity="0.6" stroke-linecap="round" />
+  <path d="M 255 135 Q 262 127 270 135 Q 278 127 285 135" stroke="#7C5228" stroke-width="2" fill="none" opacity="0.5" stroke-linecap="round" />
+  <path d="M 520 140 Q 532 128 545 140 Q 558 128 570 140" stroke="#7C5228" stroke-width="2.5" fill="none" opacity="0.6" stroke-linecap="round" />
+
+  <!-- Distant Sahyadri Hills -->
+  <path d="M 0 380 Q 180 260 380 320 T 800 290 L 800 600 L 0 600 Z" fill="url(#mountainBack)" opacity="0.75" />
+  <path d="M 0 350 Q 240 270 480 340 T 800 320 L 800 650 L 0 650 Z" fill="url(#mountainFront)" opacity="0.9" />
+
+  <!-- Traditional Tile-roof Cow Barn in distance -->
+  <g transform="translate(480, 310)" opacity="0.95">
+    <!-- Shed Base & Pillars -->
+    <rect x="20" y="50" width="220" height="50" fill="#E2D4B7" rx="3" />
+    <rect x="35" y="55" width="10" height="45" fill="#8B5130" />
+    <rect x="85" y="55" width="10" height="45" fill="#8B5130" />
+    <rect x="135" y="55" width="10" height="45" fill="#8B5130" />
+    <rect x="185" y="55" width="10" height="45" fill="#8B5130" />
+    <rect x="220" y="55" width="10" height="45" fill="#8B5130" />
+    <!-- Marathi Kaularu Red Slanted Roof -->
+    <polygon points="10,50 130,10 250,50" fill="#A83921" />
+    <polygon points="10,50 130,14 250,50" fill="#BF462A" opacity="0.6" />
+    <!-- Ridge tiles -->
+    <line x1="20" y1="48" x2="240" y2="48" stroke="#7A2210" stroke-width="3" />
+    <!-- Tree next to barn -->
+    <ellipse cx="15" cy="45" rx="30" ry="40" fill="#2E5434" />
+    <ellipse cx="235" cy="40" rx="25" ry="35" fill="#2E5434" />
+  </g>
+
+  <!-- Rolling Lush Green Farm Pastures -->
+  <path d="M 0 420 Q 260 380 500 420 T 800 400 L 800 1000 L 0 1000 Z" fill="url(#pastureGrad)" />
+
+  <!-- Foreground Hill Slope -->
+  <path d="M 0 540 Q 320 490 600 550 T 800 520 L 800 1000 L 0 1000 Z" fill="#26482B" />
+
+  <!-- Sacred Indian Gir Cow (Central Hero Element) -->
+  <g transform="translate(60, 390)" filter="url(#dropShadow)">
+    <!-- Legs -->
+    <rect x="150" y="320" width="22" height="150" fill="#752B09" rx="10" />
+    <rect x="195" y="310" width="22" height="160" fill="#8F350C" rx="10" />
+    <rect x="340" y="320" width="24" height="150" fill="#752B09" rx="10" />
+    <rect x="390" y="310" width="24" height="160" fill="#8F350C" rx="10" />
+    <!-- Hooves -->
+    <path d="M 148 465 L 174 465 L 170 475 L 148 475 Z" fill="#2D1306" />
+    <path d="M 193 465 L 219 465 L 215 475 L 193 475 Z" fill="#2D1306" />
+    <path d="M 338 465 L 366 465 L 362 475 L 338 475 Z" fill="#2D1306" />
+    <path d="M 388 465 L 416 465 L 412 475 L 388 475 Z" fill="#2D1306" />
+
+    <!-- Udder (Pure Milk Indicator) -->
+    <path d="M 280 320 C 280 360 330 360 330 320 Z" fill="#E89B84" />
+    <rect x="290" y="355" width="6" height="15" fill="#D47C63" rx="3" />
+    <rect x="305" y="357" width="6" height="16" fill="#D47C63" rx="3" />
+    <rect x="320" y="355" width="6" height="15" fill="#D47C63" rx="3" />
+
+    <!-- Tail -->
+    <path d="M 425 180 Q 455 240 435 340" stroke="#752B09" stroke-width="12" fill="none" stroke-linecap="round" />
+    <path d="M 430 330 C 445 350 440 370 425 385 C 420 370 415 350 430 330 Z" fill="#2D1306" />
+
+    <!-- Body Torso -->
+    <ellipse cx="280" cy="225" rx="145" ry="95" fill="url(#cowCoat)" />
+
+    <!-- Gir Cow Pronounced Hump (कुकुद / वशिंड) -->
+    <ellipse cx="175" cy="115" rx="42" ry="50" fill="url(#cowCoat)" transform="rotate(-15 175 115)" />
+    <!-- Dewlap / Loose skin folds (गलकंबळ) -->
+    <path d="M 115 150 C 95 210 115 260 160 270 C 135 230 135 180 115 150 Z" fill="#91360D" />
+    <path d="M 130 170 C 115 220 135 250 170 260 C 150 230 150 190 130 170 Z" fill="#752B09" opacity="0.6" />
+
+    <!-- Cow Neck & Head -->
+    <path d="M 150 130 L 105 130 L 60 170 C 45 185 45 210 65 225 L 115 220 L 160 210 Z" fill="url(#cowCoat)" />
+    <!-- Gir Convex Forehead (विशाल कपाळ) -->
+    <ellipse cx="95" cy="140" rx="35" ry="25" fill="#B34718" transform="rotate(-20 95 140)" />
+
+    <!-- Long Pendulous Curved Ears -->
+    <path d="M 110 155 C 130 190 120 230 100 240 C 95 225 105 180 110 155 Z" fill="#C25A2C" />
+    <path d="M 107 165 C 118 190 113 218 102 225" stroke="#7A2D09" stroke-width="3" fill="none" />
+
+    <!-- Gir Curved Horns (वळणदार शिंगे) -->
+    <path d="M 115 125 C 135 90 125 50 100 45 C 105 65 115 95 105 125 Z" fill="#261E1A" />
+    <path d="M 95 120 C 110 85 95 55 80 50 C 88 70 95 95 88 120 Z" fill="#3D322B" />
+
+    <!-- Muzzle / Mouth -->
+    <ellipse cx="58" cy="198" rx="20" ry="18" fill="#422013" />
+    <!-- Nostril -->
+    <ellipse cx="52" cy="198" rx="4" ry="6" fill="#1A0A04" />
+    <ellipse cx="64" cy="202" rx="3" ry="5" fill="#1A0A04" />
+
+    <!-- Kind, Sacred Eye -->
+    <ellipse cx="85" cy="152" rx="9" ry="6" fill="#201108" />
+    <circle cx="83" cy="150" r="2.5" fill="#FFFFFF" />
+
+    <!-- Maharashtrian Traditional Red Tilak & Flower Garland -->
+    <ellipse cx="78" cy="142" rx="4" ry="7" fill="#DC2626" />
+    <!-- Brass Bell Necklace (घंटा) -->
+    <path d="M 95 180 Q 120 200 135 180" stroke="#F59E0B" stroke-width="7" fill="none" />
+    <circle cx="115" cy="198" r="9" fill="url(#brassGrad)" />
+    <path d="M 111 207 L 119 207 L 115 214 Z" fill="#B45309" />
+  </g>
+
+  <!-- Large Traditional Brass Milk Cans in Foreground (चरवी व हंडा) -->
+  <g transform="translate(480, 610)" filter="url(#dropShadow)">
+    <!-- Big Brass Can Base -->
+    <ellipse cx="140" cy="290" rx="90" ry="30" fill="#7A4E03" />
+    
+    <!-- Milk Can Body -->
+    <path d="M 60 270 C 50 200 65 120 95 90 L 185 90 C 215 120 230 200 220 270 Z" fill="url(#brassGrad)" />
+    <!-- Can Rim & Shoulder rings -->
+    <ellipse cx="140" cy="90" rx="48" ry="12" fill="url(#brassGrad)" />
+    <ellipse cx="140" cy="80" rx="42" ry="10" fill="#D97706" />
+    <ellipse cx="140" cy="78" rx="40" ry="9" fill="#FFFBEB" opacity="0.7" />
+    <rect x="100" y="60" width="80" height="20" fill="url(#brassGrad)" rx="4" />
+    <ellipse cx="140" cy="60" rx="40" ry="8" fill="#FDE68A" />
+    
+    <!-- Brass Handle -->
+    <path d="M 70 120 Q 30 160 55 210" stroke="url(#brassGrad)" stroke-width="12" fill="none" stroke-linecap="round" />
+    <path d="M 210 120 Q 250 160 225 210" stroke="url(#brassGrad)" stroke-width="12" fill="none" stroke-linecap="round" />
+
+    <!-- Pure Fresh Milk Splash spilling gracefully from can -->
+    <path d="M 130 65 Q 110 30 95 5 C 80 40 90 75 120 70 Z" fill="url(#milkGrad)" opacity="0.95" />
+    <circle cx="85" cy="5" r="7" fill="#FFFFFF" />
+    <circle cx="105" cy="-8" r="5" fill="#FFFFFF" />
+    <circle cx="70" cy="25" r="4" fill="#FFFFFF" />
+    <!-- Glistening Highlights -->
+    <line x1="90" y1="120" x2="80" y2="250" stroke="#FFFFFF" stroke-width="8" opacity="0.6" stroke-linecap="round" />
+    <line x1="102" y1="130" x2="96" y2="230" stroke="#FFFBEB" stroke-width="4" opacity="0.8" stroke-linecap="round" />
+  </g>
+
+  <!-- Traditional Earthen Clay Bilona Pot (दह्याची घागर व रवी) -->
+  <g transform="translate(320, 680)" filter="url(#dropShadow)">
+    <ellipse cx="90" cy="220" rx="75" ry="25" fill="#3D1808" />
+    <!-- Earthen Pot Round Body -->
+    <circle cx="90" cy="140" r="75" fill="url(#clayGrad)" />
+    <!-- Neck -->
+    <path d="M 50 85 L 130 85 L 120 105 L 60 105 Z" fill="#A0481F" />
+    <!-- Pot Lip -->
+    <ellipse cx="90" cy="85" rx="42" ry="12" fill="#D47343" />
+    <ellipse cx="90" cy="82" rx="36" ry="9" fill="#FFFDF5" opacity="0.9" /> <!-- Thick White Butter / Curd Surface -->
+
+    <!-- Traditional Wooden Churner Rod (रवी) -->
+    <rect x="85" y="-30" width="10" height="130" fill="#C28847" rx="2" />
+    <polygon points="80,100 100,100 90,80" fill="#8C581E" />
+    <!-- Churning Rope (नेती) -->
+    <ellipse cx="90" cy="30" rx="14" ry="6" fill="none" stroke="#E2C17D" stroke-width="4" />
+    <ellipse cx="90" cy="40" rx="14" ry="6" fill="none" stroke="#E2C17D" stroke-width="4" />
+
+    <!-- Pure White Butter Dollop on Rim -->
+    <ellipse cx="98" cy="80" rx="16" ry="10" fill="#FFFFFF" />
+    <circle cx="106" cy="76" r="6" fill="#FFFDF0" />
+
+    <!-- Traditional Warli / Tribal White Motif Band around Pot -->
+    <path d="M 30 140 Q 90 170 150 140" stroke="#FFF5EA" stroke-width="3" fill="none" stroke-dasharray="6,6" opacity="0.8" />
+  </g>
+
+  <!-- Foreground Golden Grass Tuft & Wild Flowers -->
+  <path d="M 0 960 Q 120 890 220 980 T 500 940 T 800 970 L 800 1000 L 0 1000 Z" fill="#142B18" />
+  <path d="M 40 920 Q 55 860 70 930" stroke="#4E8757" stroke-width="4" fill="none" stroke-linecap="round" />
+  <path d="M 65 915 Q 85 850 95 925" stroke="#E5B25D" stroke-width="4" fill="none" stroke-linecap="round" />
+  <path d="M 85 925 Q 110 870 120 935" stroke="#4E8757" stroke-width="3" fill="none" stroke-linecap="round" />
+
+  <path d="M 720 910 Q 740 850 760 920" stroke="#E5B25D" stroke-width="4" fill="none" stroke-linecap="round" />
+  <path d="M 690 925 Q 710 860 725 930" stroke="#4E8757" stroke-width="3" fill="none" stroke-linecap="round" />
+
+  <!-- Premium Quality Seal Ribbon Badge at top right -->
+  <g transform="translate(560, 40)" filter="url(#dropShadow)">
+    <circle cx="80" cy="80" r="70" fill="url(#brassGrad)" stroke="#FFFFFF" stroke-width="3" />
+    <circle cx="80" cy="80" r="60" fill="#24442B" />
+    <circle cx="80" cy="80" r="54" fill="none" stroke="#F5DE82" stroke-width="2" stroke-dasharray="4,3" />
+    
+    <!-- Text Inside Badge -->
+    <text x="80" y="65" text-anchor="middle" font-family="'Mukta', sans-serif" font-weight="800" font-size="14" fill="#FDE68A" letter-spacing="1">
+      १००% अस्सल
+    </text>
+    <text x="80" y="86" text-anchor="middle" font-family="'Mukta', sans-serif" font-weight="900" font-size="20" fill="#FFFFFF">
+      गो-दुग्ध
+    </text>
+    <text x="80" y="105" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="10" fill="#F5DE82" letter-spacing="0.5">
+      PURE DAIRY
+    </text>
+    <polygon points="80,118 70,145 80,138 90,145" fill="#D97706" />
+  </g>
+
+  <!-- Bottom Farm Name Watermark / Emblem -->
+  <g transform="translate(40, 910)">
+    <rect x="0" y="0" width="310" height="52" rx="26" fill="#0E2313" opacity="0.85" stroke="#ECC648" stroke-width="1.5" />
+    <text x="32" y="32" font-family="'Mukta', sans-serif" font-weight="800" font-size="19" fill="#FFFDF5">
+      त्रिमूर्ती डेअरी फार्म
+    </text>
+    <text x="225" y="31" font-family="sans-serif" font-weight="700" font-size="11" fill="#F5DE82">
+      • MAHARASHTRA
+    </text>
+  </g>
+</svg>
